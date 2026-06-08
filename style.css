@@ -1,0 +1,150 @@
+/* ========== BASE ========== */
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #f4f4f4;
+  text-align: center;
+  margin: 0;
+  color: #2c3e50;
+  transition: all 0.3s ease;
+}
+
+/* container */
+.container {
+  width: 700px;
+  margin: 0 auto;
+  animation: fadeIn 1s ease-in-out;
+}
+
+/* ========== CARDS ========== */
+.card {
+  background: white;
+  padding: 30px;
+  margin: 20px 0;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+
+  transition: all 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+}
+
+/* ========== IMAGE ========== */
+img {
+  width: 150px;
+  border-radius: 50%;
+  margin-bottom: 15px;
+  transition: transform 0.3s ease;
+}
+
+img:hover {
+  transform: scale(1.05);
+}
+
+/* ========== TEXT ========== */
+h1 {
+  color: #2c3e50;
+  animation: fadeInDown 1s ease;
+}
+
+h2 {
+  color: #6c63ff;
+}
+
+/* ========== LINKS ========== */
+a {
+  text-decoration: none;
+  color: #6c63ff;
+  font-weight: bold;
+  transition: color 0.3s ease;
+}
+
+a:hover {
+  color: #4f46e5;
+}
+
+/* ========== BUTTON ========== */
+.btn {
+  display: inline-block;
+  background: #6c63ff;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 6px;
+  margin-top: 10px;
+
+  transition: all 0.3s ease;
+}
+
+.btn:hover {
+  background: #4f46e5;
+  transform: scale(1.05);
+}
+
+/* ========== LIST ========== */
+.list-inline {
+  list-style: none;
+  padding: 0;
+}
+
+.list-inline li {
+  display: inline;
+  margin: 0 10px;
+}
+
+/* ========== ANIMATIONS ========== */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes fadeInDown {
+  from {
+    opacity: 0;
+    transform: translateY(-20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ========== DARK MODE ========== */
+body.dark {
+  background-color: #121212;
+  color: #f1f1f1;
+}
+
+body.dark .card {
+  background-color: #1e1e1e;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.4);
+}
+
+body.dark h1 {
+  color: #ffffff;
+}
+
+body.dark h2 {
+  color: #9b8cff;
+}
+
+body.dark a {
+  color: #9b8cff;
+}
+
+body.dark a:hover {
+  color: #c4b5fd;
+}
+
+body.dark .btn {
+  background: #9b8cff;
+}
+
+body.dark .btn:hover {
+  background: #7c6cf3;
+}
